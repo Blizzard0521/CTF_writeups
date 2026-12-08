@@ -9,3 +9,4 @@ Part of my red team learning path. Projects live in [Cyber-Labs](https://github.
 
 | Date | Platform | Box | Difficulty | Key Techniques |
 |------|----------|-----|------------|----------------|
+|8/12/2026| THM | RootMe | Easy | nmap |
